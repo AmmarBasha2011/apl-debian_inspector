@@ -1,20 +1,20 @@
 {
-  "name": "debian_inspector",
-  "package": "debian_inspector",
-  "version": "1.0.0",
-  "title": "مكتبة debian_inspector — مكتبة debian_inspector للغة APL للغة APL",
-  "description": "مكتبة debian_inspector للغة APL. كلمات عربية للغة APL تلف حزمة debian_inspector.",
-  "entry": "debian_inspector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "debian_inspector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "debian_inspector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-debian_inspector"
+ "name": "debian_inspector",
+ "package": "debian_inspector",
+ "version": "1.0.0",
+ "title": "مكتبة debian_inspector للغة APL",
+ "description": "مكتبة debian_inspector للغة APL. كلمات عربية للغة APL تلف حزمة debian_inspector.",
+ "entry": "debian_inspector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "debian_inspector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "debian_inspector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-debian_inspector"
 }
